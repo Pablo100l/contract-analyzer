@@ -60,7 +60,6 @@ contract-analyzer/
    ```text
    streamlit
    google-genai
-   hashlib
    ```
 
 4. **Configure secrets locally**
