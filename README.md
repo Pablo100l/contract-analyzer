@@ -1,3 +1,4 @@
+![Contract Analyzer UI](screenshot1.png)
 ## Execution Lifecycle
 
 1. **Key Resolution**: Checks `st.secrets["GEMINI_API_KEY"]` first, then falls back to the `GEMINI_API_KEY` environment variable.
